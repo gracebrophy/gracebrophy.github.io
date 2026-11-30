@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title                    : "Grace Brophy"
 title_separator          : "-"
 name                     : &name "Grace Brophy"
-description              : &description "Your Name's academic portfolio"   # Update this with a general description of your site, this is the default if not overridden by a page
+description              : &description "Grace Brophy, PhD candidate in mathematics at Tufts University"   # Update this with a general description of your site, this is the default if not overridden by a page
 url                      : https://gracebrophy.github.io # The base hostname & protocol for your site e.g. "https://[your GitHub username].github.io",
                                                            # or if you already have some other page hosted on Github then use "https://[your GitHub username].github.io/[Your Repo Name]"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
@@ -24,10 +24,10 @@ repository               : "gracebrophy/gracebrophy.github.io"
 author:
   # Biographic information
   avatar           : "profile.png"
-  name             : "Your Sidebar Name"
+  name             : "Grace Brophy"
   pronouns         : "she/her" 
-  bio              : "Short biography for the left-hand sidebar"
-  location         : "Somerville, MA"
+  bio              : "PhD Candidate in Mathematics at Tufts University"
+  location         : "Medford, MA"
   employer         : "Tufts University"
   uri              : # URL
   email            : "grace.brophy@tufts.edu" 
@@ -51,7 +51,7 @@ author:
   bitbucket        : # Username - Update with your username on the site
   codepen          : # Username
   dribbble         : # Username
-  github           : "academicpages"
+  github           : # Username
   kaggle           : # Username  
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
@@ -66,7 +66,7 @@ author:
   keybase          : # Username
   instagram        : # Username
   lastfm           : # Username
-  linkedin         : # Username
+  linkedin         : "grace-brophy"
   mastodon         : # URL
   medium           : # URL
   pinterest        : # Username
