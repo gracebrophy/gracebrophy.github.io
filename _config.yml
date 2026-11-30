@@ -8,7 +8,7 @@
 
 # Basic Site Settings
 locale                   : "en-US"
-site_theme               : "default" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
+site_theme               : "dirt" # The available themes options are "default", "air", "sunrise", "mint", "dirt" and "contrast"
 title                    : "Grace Brophy"
 title_separator          : "-"
 name                     : &name "Grace Brophy"
@@ -23,7 +23,7 @@ repository               : "gracebrophy/gracebrophy.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-  avatar           : "profile.png"
+  avatar           : "grace.jpg"
   name             : "Grace Brophy"
   pronouns         : "she/her" 
   bio              : "PhD Candidate in Mathematics at Tufts University"
