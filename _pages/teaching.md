@@ -5,7 +5,7 @@ permalink: /teaching/
 author_profile: true
 ---
 
-## Lead Instructor/Instructor of Record
+## Instructor of Record
 
 * Summer 2025: Tufts University, Math 32 (Calculus I)
 
@@ -16,7 +16,7 @@ author_profile: true
 * Spring 2025: Tufts University, Math 34 (Calculus II)
 * Fall 2024: Tufts University, Math 32 (Calculus I)
 * Spring 2022–Spring 2024: Hamilton College, Computer Science Department
-  * I hosted drop-in office hours, graded for Algorithms and Data Structures (CS 230), and assisted students in Intro to Computer Science (CS 101) lab sections
+  * I hosted drop-in office hours, graded for CS 230 (Algorithms and Data Structures), and assisted students in CS 101 (Intro to Computer Science) lab sections
 
 ## Tutoring
 
